@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MyCalculator</string>
+    <string name="plus">+</string>
+    <string name="minus">-</string>
+    <string name="into">x</string>
+    <string name="divise">/</string>
+</resources>
